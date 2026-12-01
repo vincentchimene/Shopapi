@@ -71,5 +71,6 @@ class ReviewViewSet(ModelViewSet):
 
     def get_serializer_context(self):
         return {'user': self.request.user, 'product': self.kwargs['product_pk']}
+#     lets go again
 
 
